@@ -8,6 +8,18 @@ HASH_SIGNATURES = [
         "note": "32 hex chars is the most ambiguous length.",
     },
     {
+        "match_type": "length",
+        "value": 40,
+        "algorithms": ["SHA-1"],
+        "note": "40 hex chars, most likely SHA-1.",
+    },
+    {
+        "match_type": "length",
+        "value": 64,
+        "algorithms": ["SHA-256"],
+        "note": "64 hex chars, most likely SHA-256 (SHA3-256 has the same length).",
+    },
+    {
         "match_type": "prefix",
         "value": "$2b$",
         "algorithms": ["bcrypt"],

@@ -6,7 +6,7 @@ Terminal tool that guesses which hashing algorithm produced a given hash, based 
 ## Usage
 
 ```bash
-python hash_identifier.py
+python Hash_Identifier.py
 ```
 
 Paste a hash when prompted. Type `exit` to quit.
